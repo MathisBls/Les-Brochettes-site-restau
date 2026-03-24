@@ -1,0 +1,21 @@
+{
+  "name": "Aux Brochettes",
+  "short_name": "Aux Brochettes",
+  "description": "Restaurant de couscous & grillades — Paris 14e",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#C4724E",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

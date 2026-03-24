@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:auxbrochettes.eatbu.com)",
+      "WebFetch(domain:www.tripadvisor.fr)",
+      "WebFetch(domain:restaurantguru.com)",
+      "WebFetch(domain:www.ubereats.com)",
+      "WebFetch(domain:716lavie.com)",
+      "WebFetch(domain:restaurants-de-france.fr)",
+      "WebFetch(domain:www.keskeces.fr)",
+      "WebFetch(domain:restaurant.restaurants-de-france.fr)",
+      "WebFetch(domain:www.eat-list.fr)",
+      "WebFetch(domain:www.restoclub.fr)",
+      "WebFetch(domain:www.horairesdouverture24.fr)",
+      "WebFetch(domain:mapstr.com)",
+      "WebFetch(domain:fr.mappy.com)"
+    ]
+  }
+}

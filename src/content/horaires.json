@@ -1,0 +1,12 @@
+{
+  "timezone": "Europe/Paris",
+  "schedule": [
+    { "day": "Lundi",    "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+    { "day": "Mardi",    "periods": [{"open": "12:00", "close": "23:00"}], "note": "Service continu" },
+    { "day": "Mercredi", "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+    { "day": "Jeudi",    "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+    { "day": "Vendredi", "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+    { "day": "Samedi",   "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+    { "day": "Dimanche", "periods": [{"open": "12:00", "close": "15:00"}], "note": "Midi uniquement" }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "scraped_at": "2026-03-22",
+    "sources": [
+      "https://auxbrochettes.eatbu.com/?lang=en",
+      "https://716lavie.com/aux-brochettes-paris-75014/",
+      "https://restaurants-de-france.fr/fr/aux-brochettes-paris-2106409.html",
+      "https://restaurant.restaurants-de-france.fr/aux-brochettes-2106409.html",
+      "https://www.eat-list.fr/paris-14-75014/viandes-et-grillades-37/aux-brochettes-205048",
+      "https://mapstr.com/place/ajATSHNUAFg/aux-brochettes-paris-restaurant-couscous-oriental-716-maghreb",
+      "https://fr.mappy.com/poi/4d67e8be057f2507e3ee79ca",
+      "https://www.ubereats.com/fr-en/store/aux-brochettes/qaLku0t_Uoes0e4BayQyOw",
+      "https://www.societe.com/societe/monsieur-hakim-hamdous-517841557.html",
+      "https://www.tripadvisor.fr/Restaurant_Review-g187147-d30454795-Reviews-Aux_Brochettes-Paris_Ile_de_France.html",
+      "https://www.keskeces.fr/restaurant/aux-brochettes-75014-paris.html",
+      "https://restaurantguru.com/Aux-Brochettes-Paris-2"
+    ]
+  },
+
+  "restaurant": {
+    "name": "Aux Brochettes",
+    "trade_name": "Aux Brochettes",
+    "legal_name": "MONSIEUR HAKIM HAMDOUS",
+    "legal_form": "Entrepreneur individuel",
+    "address": {
+      "street": "82 Rue du Moulin Vert",
+      "postal_code": "75014",
+      "city": "Paris",
+      "country": "France",
+      "arrondissement": "14ème",
+      "quartier": "Plaisance / Pernety"
+    },
+    "geo": {
+      "latitude": 48.8317374,
+      "longitude": 2.3191294
+    },
+    "contact": {
+      "phone": "+33 1 45 42 13 44",
+      "phone_display": "01 45 42 13 44",
+      "email": "hamdoushakim@gmail.com"
+    },
+    "owner": {
+      "name": "Hakim HAMDOUS",
+      "title": "Propriétaire / Gérant",
+      "notes": "Le patron est décrit comme accueillant, souriant, flexible. Il sort fumer et discuter avec les habitués mais surveille sa salle. Le cuisinier travaille seul en cuisine. Transmission familiale évoquée dans les avis (père puis fils)."
+    },
+    "legal": {
+      "siren": "517841557",
+      "siret": "51784155700013",
+      "tva_intracommunautaire": "FR37517841557",
+      "naf_ape": "5610A",
+      "naf_label": "Restauration traditionnelle",
+      "date_creation": "2009-09-01",
+      "effectif": "1-2 salariés (2023)",
+      "pages_jaunes_id": "02428648"
+    },
+    "website": {
+      "current": "https://auxbrochettes.eatbu.com",
+      "platform": "DISH (template basique)",
+      "future_domain": "auxbrochettes.fr"
+    }
+  },
+
+  "horaires": {
+    "timezone": "Europe/Paris",
+    "schedule": [
+      { "day": "Lundi",    "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+      { "day": "Mardi",    "periods": [{"open": "12:00", "close": "23:00"}], "note": "Service continu" },
+      { "day": "Mercredi", "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+      { "day": "Jeudi",    "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+      { "day": "Vendredi", "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+      { "day": "Samedi",   "periods": [{"open": "12:00", "close": "15:00"}, {"open": "19:00", "close": "23:00"}] },
+      { "day": "Dimanche", "periods": [{"open": "12:00", "close": "15:00"}], "note": "Midi uniquement" }
+    ],
+    "note_uber_eats": "Les horaires Uber Eats peuvent différer (mardi: 12h-15h seulement)"
+  },
+
+  "acces": {
+    "metro": [
+      { "station": "Pernety", "ligne": "13", "distance_m": 300 },
+      { "station": "Alésia", "ligne": "4", "distance_m": 600 }
+    ],
+    "bus": [
+      { "arret": "Alésia – Didot", "lignes": ["58", "62"] }
+    ],
+    "parking": "Stationnement en voirie (payant)",
+    "reperes_locaux": [
+      "Église Notre-Dame-du-Travail (charpente métallique de l'Expo 1900)",
+      "Impasse du Moulin Vert (pittoresque)",
+      "Place de la Garenne",
+      "BOB Hotel (en face ou tout proche)"
+    ],
+    "directions_humaines": "Descendez à Pernety, prenez la rue du Moulin Vert, passez devant le BOB Hotel, c'est juste après sur votre droite"
+  },
+
+  "menu": {
+    "currency": "EUR",
+    "price_range": "€€",
+    "budget_moyen_par_personne": { "min": 10, "max": 30 },
+    "categories": [
+      {
+        "name": "Couscous Maison",
+        "description": "Semoule fine beurrée, bouillon de légumes aux épices, servie avec viande au choix",
+        "items": [
+          { "name": "Couscous Brochette Maison", "price": 19.00, "tags": ["signature"] },
+          { "name": "Couscous Mouton Maison", "price": 19.00, "tags": ["populaire"] },
+          { "name": "Couscous Poulet Maison", "price": 19.00, "tags": [] },
+          { "name": "Couscous Merguez Maison", "price": 19.00, "tags": [] },
+          { "name": "Couscous Bœuf Maison", "price": 19.00, "tags": [] },
+          { "name": "Couscous Kabyle Poulet", "price": 12.50, "tags": ["ancien prix Mapstr"], "note": "Prix relevé sur Mapstr, peut avoir changé" },
+          { "name": "Couscous Boulettes", "price": 13.00, "tags": ["ancien prix Mapstr"], "note": "Prix relevé sur Mapstr, peut avoir changé" }
+        ]
+      },
+      {
+        "name": "Couscous Royal",
+        "description": "La version somptueuse : mouton, poulet fermier, merguez maison, brochettes d'agneau, boulettes. Le monument.",
+        "items": [
+          { "name": "Couscous Brochette Royal", "price": 18.00, "tags": ["best-seller"] },
+          { "name": "Couscous Mouton Royal", "price": null, "tags": [] },
+          { "name": "Couscous Poulet Royal", "price": null, "tags": [] },
+          { "name": "Couscous Merguez Royal", "price": null, "tags": [] },
+          { "name": "Couscous Royal (complet)", "price": null, "tags": ["signature", "most-recommended"], "description": "Mouton, poulet, merguez, brochettes, boulettes — le monument" },
+          { "name": "Couscous Mixte", "price": null, "tags": [] }
+        ]
+      },
+      {
+        "name": "Couscous Spéciaux",
+        "items": [
+          { "name": "Couscous Méchoui", "price": null, "tags": ["premium"], "note": "Mentionné dans les avis comme 'trop top'" }
+        ]
+      },
+      {
+        "name": "Tajines",
+        "description": "Carte mentionnée dans les avis, détails non confirmés en ligne",
+        "items": [
+          { "name": "Tajine Agneau", "price": null, "tags": [], "note": "Mentionné dans les avis" },
+          { "name": "Tajine Poulet", "price": null, "tags": [], "note": "Mentionné dans les avis" }
+        ]
+      },
+      {
+        "name": "Grillades & Brochettes",
+        "description": "Spécialité maison — brochettes d'agneau grillées minute, merguez artisanales",
+        "items": [
+          { "name": "Brochettes d'agneau", "price": null, "tags": ["spécialité maison"] },
+          { "name": "Merguez artisanales", "price": null, "tags": ["fait maison"] }
+        ]
+      },
+      {
+        "name": "Boissons",
+        "items": [
+          { "name": "Thé à la menthe traditionnel", "price": null, "tags": ["classique"] },
+          { "name": "Jus d'abricot", "price": null, "tags": [] },
+          { "name": "Jus d'ananas", "price": null, "tags": [] },
+          { "name": "Jus d'orange", "price": null, "tags": [] },
+          { "name": "Jus de pamplemousse", "price": null, "tags": [] },
+          { "name": "Jus de tomate", "price": null, "tags": [] },
+          { "name": "Sodas (formats au choix)", "price": null, "tags": [] },
+          { "name": "Carte des vins", "price": null, "tags": [], "note": "Centrée Maghreb, vins et bières disponibles" },
+          { "name": "Bière", "price": null, "tags": [] },
+          { "name": "Cocktails et apéritifs", "price": null, "tags": [] },
+          { "name": "Café", "price": null, "tags": ["recommandé dans les avis"] }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          { "name": "Baklavas", "price": null, "tags": ["fait maison"] },
+          { "name": "Tarte aux pommes", "price": null, "tags": [] },
+          { "name": "Pâtisseries orientales", "price": null, "tags": ["fait maison"] }
+        ]
+      }
+    ],
+    "note_prix": "Le patron a résisté 4 ans avant d'augmenter ses prix d'1,50€ (source: 716lavie, août 2023). Les anciens prix (mouton à 13,50€) ont été revus à la hausse. Prix Uber Eats à 19€ en 2026."
+  },
+
+  "services": {
+    "sur_place": true,
+    "a_emporter": true,
+    "livraison": true,
+    "livraison_plateformes": ["Uber Eats"],
+    "terrasse": true,
+    "terrasse_note": "Terrasse ensoleillée",
+    "evenements_prives": true,
+    "receptions_mariage": true,
+    "reservation": true,
+    "groupes": true,
+    "animaux_acceptes": true,
+    "acces_handicape": true,
+    "enfants_bienvenus": true,
+    "wifi": null,
+    "traiteur": true
+  },
+
+  "paiements": {
+    "especes": true,
+    "cheque": true,
+    "visa": true,
+    "mastercard": true,
+    "carte_debit": true,
+    "titres_restaurant": true,
+    "titres_restaurant_types": ["Sodexo", "Pluxee"],
+    "american_express": null
+  },
+
+  "ratings": {
+    "google": { "score": 4.7, "count": "100+", "note": "Certaines sources disent 4.8" },
+    "restaurant_guru": { "score": 4.8, "count": 129 },
+    "tripadvisor": { "url": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d30454795-Reviews-Aux_Brochettes-Paris_Ile_de_France.html" },
+    "mapstr": { "users_saved": 69, "reviews": 19 },
+    "keskeces": { "score": 4.8, "count": 130 }
+  },
+
+  "avis_clients": {
+    "themes_positifs": [
+      "Couscous exceptionnel, portions très généreuses",
+      "Accueil chaleureux du patron (Hakim), souriant et disponible",
+      "Rapport qualité-prix exceptionnel pour Paris",
+      "Viande super tendre, bien cuite — surtout le mouton et l'agneau",
+      "Ambiance familiale et conviviale, clientèle d'habitués",
+      "Adresse de quartier cachée, planque à connaître",
+      "Semoule fine et bien beurrée",
+      "Merguez et boulettes très bonnes",
+      "Recettes transmises de père en fils",
+      "Service rapide et attentif",
+      "Le patron sort fumer et papoter mais surveille sa salle",
+      "Les habitués commandent du champagne pour trinquer avec le patron",
+      "Couscous tunisien/kabyle qui déboite",
+      "Meilleur couscous goûté depuis longtemps"
+    ],
+    "themes_negatifs": [
+      "Assaisonnement parfois insuffisant (semoule fade sans sel ajouté)",
+      "Légumes pas assez nombreux dans le bouillon",
+      "Politique d'emballage à emporter parfois restrictive (viande OK, semoule/légumes non)"
+    ],
+    "verbatims": [
+      "Couscous de folie, meilleur que j'ai goûté depuis longtemps",
+      "Couscous incroyable même sans viande !! Pas cher du tout",
+      "Restaurant de quartier... très bon couscous avec bon rapport qualité prix",
+      "Bon couscous tunisien avec viande super tendre bien cuite",
+      "Super accueil et super couscous",
+      "Patron adorable, on a passé un merveilleux moment",
+      "Excellent couscous, portion très généreuse et service de qualité",
+      "Notre couscous méchoui ! Trop top !",
+      "Couscous authentique et délicieux",
+      "Un bon signe : un client seul m'a souhaité bon appétit en passant devant ma table",
+      "Non-parisiens tout contents de dégoter cette trouvaille gourmande, abordable et chaleureuse en plein Paris",
+      "Les prix sont très honnêtes, une grande surprise pour une ville comme Paris",
+      "On a connu papa, aujourd'hui c'est le fils",
+      "Moi j'aime la viande bouillie (citation du patron)"
+    ]
+  },
+
+  "adn_personnalite": {
+    "identite": "Restaurant de quartier authentique, adresse cachée qu'on se refile entre connaisseurs",
+    "cuisine_tags": ["Couscous", "Cuisine Orientale", "Grillades", "Cuisine Marocaine", "Cuisine Kabyle", "Cuisine Tunisienne", "Cuisine Nord-Africaine", "Cuisine Maghrébine", "Méditerranéen"],
+    "ambiance": "Familiale, conviviale, chaleureuse, bistrot de quartier, déco vintage hybride (boiseries auvergnates + cuivres artisanaux kabyles)",
+    "clientele": "Habitués fidèles du quartier Pernety/Plaisance, familles, solo diners, non-parisiens qui découvrent l'adresse",
+    "histoire": "Transmission père → fils, le restaurant a accumulé une clientèle fidèle au fil des décennies dans le quartier Plaisance",
+    "anciennete": "Entreprise créée en 2009 (SIREN), mais le restaurant existait avant sous la gestion du père",
+    "particularites": [
+      "Le chef travaille seul en cuisine",
+      "Le patron accueille, sert et discute avec les clients",
+      "Déco vintage hybride — boiseries auvergnates + cuivres artisanaux kabyles",
+      "Quartier Plaisance/Pernety — ancien village ouvrier annexé à Paris en 1860",
+      "Proximité de l'Église Notre-Dame-du-Travail (charpente métallique Expo 1900)",
+      "Ruelles pavées, ambiance village, impasse du Moulin Vert pittoresque"
+    ]
+  },
+
+  "seo_keywords": [
+    "couscous Paris 14",
+    "couscous Pernety",
+    "couscous Alésia",
+    "restaurant oriental Paris 14ème",
+    "meilleur couscous Paris",
+    "couscous authentique Paris",
+    "restaurant quartier Plaisance Paris",
+    "grillades Paris 14",
+    "brochettes agneau Paris",
+    "restaurant à emporter Paris 14",
+    "couscous royal Paris",
+    "restaurant marocain Paris 14",
+    "couscous kabyle Paris",
+    "tajine Paris 14",
+    "couscous mouton Paris",
+    "restaurant halal Paris 14"
+  ],
+
+  "concurrence_note": "Attention: il existe un AUTRE restaurant 'Aux Brochettes' au 13 Rue des Tourelles, 75020 Paris (Saint-Fargeau). C'est un établissement DIFFERENT. Notre restaurant est celui du 82 Rue du Moulin Vert, 75014."
+}

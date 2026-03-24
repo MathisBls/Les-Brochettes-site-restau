@@ -1,0 +1,140 @@
+{
+  "currency": "EUR",
+  "priceRange": "€€",
+  "budgetMoyen": { "min": 15, "max": 30 },
+  "categories": [
+    {
+      "name": "Couscous Maison",
+      "description": "Notre semoule fine roulée à la main, beurrée et parfumée, servie avec un bouillon de légumes aux épices et la viande de votre choix.",
+      "items": [
+        {
+          "name": "Couscous Brochette Maison",
+          "price": 19,
+          "tags": ["signature"],
+          "description": "Semoule fine, bouillon de légumes, brochettes d'agneau grillées minute."
+        },
+        {
+          "name": "Couscous Mouton Maison",
+          "price": 19,
+          "tags": ["populaire"],
+          "description": "Morceaux de mouton fondants, longuement mijotés dans le bouillon."
+        },
+        {
+          "name": "Couscous Poulet Maison",
+          "price": 19,
+          "tags": [],
+          "description": "Poulet fermier mijoté, tendre et savoureux."
+        },
+        {
+          "name": "Couscous Merguez Maison",
+          "price": 19,
+          "tags": [],
+          "description": "Merguez artisanales, grillées à la commande."
+        },
+        {
+          "name": "Couscous Bœuf Maison",
+          "price": 19,
+          "tags": [],
+          "description": "Morceaux de bœuf tendres, cuits dans le bouillon parfumé."
+        }
+      ]
+    },
+    {
+      "name": "Couscous Royal",
+      "description": "La version somptueuse — pour ceux qui ne veulent pas choisir. Un festival de viandes sur un lit de semoule dorée.",
+      "items": [
+        {
+          "name": "Couscous Brochette Royal",
+          "price": 18,
+          "tags": ["best-seller"],
+          "description": "Semoule, bouillon, brochettes d'agneau et accompagnements royaux."
+        },
+        {
+          "name": "Couscous Royal Complet",
+          "price": null,
+          "tags": ["signature", "généreux"],
+          "description": "Le monument : mouton, poulet fermier, merguez maison, brochettes d'agneau, boulettes. Bouillon de légumes aux épices."
+        },
+        {
+          "name": "Couscous Mixte",
+          "price": null,
+          "tags": [],
+          "description": "Votre combinaison de viandes, servie avec semoule et bouillon."
+        }
+      ]
+    },
+    {
+      "name": "Couscous Spéciaux",
+      "description": "Pour les grandes occasions et les grandes tablées.",
+      "items": [
+        {
+          "name": "Couscous Méchoui",
+          "price": null,
+          "tags": ["premium"],
+          "description": "Agneau entier cuit lentement, servi sur un lit de semoule. Sur commande."
+        }
+      ]
+    },
+    {
+      "name": "Tajines",
+      "description": "Plats mijotés à feu doux dans le plat en terre traditionnel, servis brûlants.",
+      "items": [
+        {
+          "name": "Tajine Agneau",
+          "price": null,
+          "tags": [],
+          "description": "Agneau fondant aux légumes de saison et épices douces."
+        },
+        {
+          "name": "Tajine Poulet",
+          "price": null,
+          "tags": [],
+          "description": "Poulet mijoté aux olives et citrons confits."
+        }
+      ]
+    },
+    {
+      "name": "Grillades & Brochettes",
+      "description": "Notre spécialité maison — viandes sélectionnées, marinées et grillées minute au charbon.",
+      "items": [
+        {
+          "name": "Brochettes d'Agneau",
+          "price": null,
+          "tags": ["spécialité maison"],
+          "description": "Cubes d'agneau marinés, grillés à la flamme. Tendres et parfumés."
+        },
+        {
+          "name": "Merguez Artisanales",
+          "price": null,
+          "tags": ["fait maison"],
+          "description": "Nos merguez maison, préparées selon la recette familiale."
+        }
+      ]
+    },
+    {
+      "name": "Boissons",
+      "description": null,
+      "items": [
+        { "name": "Thé à la Menthe", "price": null, "tags": ["classique"], "description": "Thé vert à la menthe fraîche, servi brûlant et sucré." },
+        { "name": "Jus d'Abricot", "price": null, "tags": [], "description": null },
+        { "name": "Jus d'Ananas", "price": null, "tags": [], "description": null },
+        { "name": "Jus d'Orange", "price": null, "tags": [], "description": null },
+        { "name": "Jus de Pamplemousse", "price": null, "tags": [], "description": null },
+        { "name": "Jus de Tomate", "price": null, "tags": [], "description": null },
+        { "name": "Café", "price": null, "tags": [], "description": null },
+        { "name": "Sodas", "price": null, "tags": [], "description": "Formats au choix." },
+        { "name": "Carte des Vins", "price": null, "tags": [], "description": "Sélection de vins et bières." }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "description": "Douceurs pour finir en beauté.",
+      "items": [
+        { "name": "Baklavas", "price": null, "tags": ["fait maison"], "description": "Pâtisserie feuilletée aux amandes et miel." },
+        { "name": "Pâtisseries Orientales", "price": null, "tags": ["fait maison"], "description": "Assortiment de douceurs maison." },
+        { "name": "Tarte aux Pommes", "price": null, "tags": [], "description": null }
+      ]
+    }
+  ],
+  "notePrix": "Nos prix sont justes et honnêtes. Le patron a résisté 4 ans avant la dernière augmentation — parce qu'ici, on préfère vous servir plus que vous facturer plus."
+}

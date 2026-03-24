@@ -1,0 +1,117 @@
+{
+  "name": "Aux Brochettes",
+  "address": {
+    "street": "82 Rue du Moulin Vert",
+    "postalCode": "75014",
+    "city": "Paris",
+    "country": "France",
+    "arrondissement": "14ème",
+    "quartier": "Plaisance / Pernety"
+  },
+  "geo": {
+    "latitude": 48.8317374,
+    "longitude": 2.3191294
+  },
+  "contact": {
+    "phone": "+33145421344",
+    "phoneDisplay": "01 45 42 13 44",
+    "email": "hamdoushakim@gmail.com"
+  },
+  "owner": {
+    "name": "Hakim Hamdous",
+    "title": "Propriétaire & Gérant"
+  },
+  "legal": {
+    "siren": "517841557",
+    "siret": "51784155700013",
+    "tvaIntracommunautaire": "FR37517841557",
+    "nafApe": "5610A",
+    "nafLabel": "Restauration traditionnelle",
+    "dateCreation": "2009-09-01"
+  },
+  "access": {
+    "metro": [
+      { "station": "Pernety", "ligne": "13", "distanceM": 300 },
+      { "station": "Alésia", "ligne": "4", "distanceM": 600 }
+    ],
+    "bus": [
+      { "arret": "Alésia – Didot", "lignes": ["58", "62"] }
+    ],
+    "parking": "Stationnement en voirie (payant)",
+    "directionsHumaines": "Descendez à Pernety (ligne 13), prenez la rue du Moulin Vert, c'est à 3 minutes à pied sur votre droite.",
+    "reperesLocaux": [
+      "Église Notre-Dame-du-Travail",
+      "Impasse du Moulin Vert",
+      "Place de la Garenne"
+    ]
+  },
+  "ratings": {
+    "google": { "score": 4.7, "count": "100+" },
+    "restaurantGuru": { "score": 4.8, "count": 129 },
+    "mapstr": { "usersSaved": 69, "reviews": 19 }
+  },
+  "services": {
+    "surPlace": true,
+    "aEmporter": true,
+    "livraison": true,
+    "livraisonPlateformes": ["Uber Eats"],
+    "terrasse": true,
+    "evenementsPrives": true,
+    "receptionsMariage": true,
+    "reservation": true,
+    "groupes": true,
+    "animauxAcceptes": true,
+    "accesHandicape": true,
+    "enfantsBienvenus": true
+  },
+  "paiements": {
+    "especes": true,
+    "cheque": true,
+    "visa": true,
+    "mastercard": true,
+    "carteDebit": true,
+    "titresRestaurant": true,
+    "titresRestaurantTypes": ["Sodexo", "Pluxee"]
+  },
+  "avis": {
+    "themesPositifs": [
+      "Couscous exceptionnel, portions très généreuses",
+      "Accueil chaleureux du patron",
+      "Rapport qualité-prix exceptionnel pour Paris",
+      "Viande super tendre, bien cuite",
+      "Ambiance familiale et conviviale",
+      "Adresse de quartier cachée, planque à connaître",
+      "Recettes transmises de père en fils"
+    ],
+    "verbatims": [
+      {
+        "text": "Couscous de folie, meilleur que j'ai goûté depuis longtemps !",
+        "source": "Google"
+      },
+      {
+        "text": "Couscous incroyable même sans viande ! Pas cher du tout.",
+        "source": "Mapstr"
+      },
+      {
+        "text": "Restaurant de quartier… très bon couscous avec un rapport qualité-prix imbattable.",
+        "source": "Mapstr"
+      },
+      {
+        "text": "Patron adorable, on a passé un merveilleux moment en famille.",
+        "source": "Google"
+      },
+      {
+        "text": "Excellent couscous, portion très généreuse et service de qualité.",
+        "source": "Google"
+      },
+      {
+        "text": "Les prix sont très honnêtes, une grande surprise pour Paris.",
+        "source": "TripAdvisor"
+      }
+    ]
+  },
+  "cuisineTags": ["Couscous", "Grillades", "Cuisine Orientale", "Cuisine Marocaine", "Cuisine Kabyle", "Cuisine Nord-Africaine", "Méditerranéen"],
+  "ambiance": "Familiale, conviviale, chaleureuse — un vrai bistrot de quartier avec déco vintage, boiseries et cuivres artisanaux.",
+  "histoire": "Aux Brochettes, c'est avant tout une histoire de famille. Le père a posé les premières brochettes sur le gril, le fils Hakim a pris la relève avec la même exigence : des produits frais, des recettes transmises, et un accueil comme à la maison. Ici, le chef travaille seul en cuisine pendant que le patron accueille chaque client avec le sourire. Les habitués du quartier Plaisance le savent — c'est l'une de ces adresses qu'on se refile entre connaisseurs, dans une rue calme du 14ème, à deux pas de la pittoresque impasse du Moulin Vert.",
+  "anciennete": "2009"
+}
